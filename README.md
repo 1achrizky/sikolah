@@ -46,17 +46,17 @@ Hak akses setiap pengguna disesuaikan dengan peran dan kewenangannya di sekolah.
 
 Aplikasi dikembangkan menggunakan pendekatan modular. Setiap modul memiliki fungsi tersendiri dan dapat digunakan sesuai kebutuhan sekolah.
 
-| Modul | Deskripsi |
-|---|---|
-| Absensi | Mengelola dan memantau kehadiran siswa. |
-| Jadwal | Mengelola jadwal pelajaran dan kegiatan sekolah. |
-| Master Siswa | Mengelola data induk siswa. |
-| Master Guru | Mengelola data induk guru. |
-| CBT | Menyelenggarakan ujian berbasis komputer, termasuk pengelolaan bank soal. |
-| SPP | Mengelola tagihan dan pembayaran sekolah. |
-| Penerimaan Siswa Baru | Mengelola proses pendaftaran dan penerimaan siswa baru. |
-| eRaport | Mengelola dan menyajikan hasil belajar siswa. |
-| Assets | Mengelola data inventaris dan aset sekolah. |
+| Modul | Deskripsi | Menu |
+|---|---|---|
+| Absensi | Mengelola dan memantau kehadiran siswa. | [MN5-Absensi](MN5-Absensi/README.md) |
+| Jadwal | Mengelola jadwal pelajaran dan kegiatan sekolah. | [MN4-Jadwal](MN4-Jadwal/README.md) |
+| Master Siswa | Mengelola data induk siswa. | [MN2-Master-Siswa](MN2-Master-Siswa/README.md) |
+| Master Guru | Mengelola data induk guru. | [MN3-Master-Guru](MN3-Master-Guru/README.md) |
+| CBT | Menyelenggarakan ujian berbasis komputer, termasuk pengelolaan bank soal. | [MN8-CBT](MN8-CBT/README.md) |
+| SPP | Mengelola tagihan dan pembayaran sekolah. | [MN7-SPP](MN7-SPP/README.md) |
+| Penerimaan Siswa Baru | Mengelola proses pendaftaran dan penerimaan siswa baru. | [MN6-Penerimaan-Siswa-Baru](MN6-Penerimaan-Siswa-Baru/README.md) |
+| eRaport | Mengelola dan menyajikan hasil belajar siswa. | [MN9-eRaport](MN9-eRaport/README.md) |
+| Assets | Mengelola data inventaris dan aset sekolah. | [MN10-Assets](MN10-Assets/README.md) |
 
 Daftar modul dapat berkembang mengikuti kebutuhan operasional sekolah.
 
@@ -79,13 +79,34 @@ Pengembangan aplikasi mengikuti beberapa prinsip utama:
 - **Flexible:** Sekolah dapat memilih layanan sesuai kebutuhan.
 - **Secure:** Data dan akses pengguna dilindungi berdasarkan hak akses dan kepemilikan sekolah.
 
-## 8. Dokumentasi Project
+## 8. Struktur Dokumentasi Project
 
-Dokumentasi project digunakan sebagai acuan bersama selama proses perencanaan, pengembangan, pengujian, dan pemeliharaan aplikasi.
+Dokumentasi disusun **berdasarkan menu aplikasi**. Setiap menu memiliki `README.md` dan folder `Sprints/`; sprint berada di dalam menu terkait. Penomoran menu mengikuti urutan pembangunan dan dependensi, bukan urutan sidebar aplikasi.
 
-Dokumentasi ini menjadi sumber referensi bagi tim pengembang dan AI agent agar setiap pekerjaan dilakukan berdasarkan kebutuhan dan keputusan project yang telah disepakati.
+Setiap menu berisi:
 
-Detail kebutuhan, proses bisnis, spesifikasi teknis, dan pembagian pekerjaan didokumentasikan pada dokumen masing-masing.
+- `README.md` — tujuan menu, pengguna dan peran, daftar fitur, indeks sprint, dan pertanyaan terbuka.
+- `Sprints/Sprint_<n>/README.md` — goal, scope, acceptance criteria, dependensi, dan handoff sprint.
+- `Sprints/Sprint_<n>/MoM.md` — ringkasan sumber kebutuhan; bukan notulen rapat.
+
+Technical docs (UI Flow, Data Model, API Contract) dan work items **tidak disimpan di tree ini**. Dokumen tersebut akan dibuat ulang oleh agent tech-docs dan WI-builder per sprint.
+
+### Menu Map
+
+| Menu | Direktori | Sprint | Tujuan |
+|---|---|---|---|
+| Platform Foundation | [MN1-Platform-Foundation](MN1-Platform-Foundation/README.md) | Sprint_1 | Autentikasi, sekolah, katalog modul, pengguna, peran, dan isolasi tenant |
+| Master Siswa | [MN2-Master-Siswa](MN2-Master-Siswa/README.md) | Sprint_1 | Data induk siswa |
+| Master Guru | [MN3-Master-Guru](MN3-Master-Guru/README.md) | Sprint_1 | Data induk guru |
+| Jadwal | [MN4-Jadwal](MN4-Jadwal/README.md) | Sprint_1 | Jadwal pelajaran dan kegiatan sekolah |
+| Absensi | [MN5-Absensi](MN5-Absensi/README.md) | Sprint_1 | Pencatatan dan rekap kehadiran siswa |
+| Penerimaan Siswa Baru | [MN6-Penerimaan-Siswa-Baru](MN6-Penerimaan-Siswa-Baru/README.md) | Sprint_1 | Pendaftaran, seleksi, dan konversi calon siswa |
+| SPP | [MN7-SPP](MN7-SPP/README.md) | Sprint_1 | Tagihan dan pembayaran sekolah |
+| CBT | [MN8-CBT](MN8-CBT/README.md) | Sprint_1 | Bank soal dan ujian berbasis komputer |
+| eRaport | [MN9-eRaport](MN9-eRaport/README.md) | Sprint_1 | Nilai dan rapor digital |
+| Assets | [MN10-Assets](MN10-Assets/README.md) | Sprint_1 | Inventaris dan aset sekolah |
+
+Rencana urutan pembangunan dan dependensi antar-menu ada di [`Sprint-Plan.md`](Sprint-Plan.md).
 
 ---
 
