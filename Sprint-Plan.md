@@ -62,13 +62,15 @@ Urutan ini dapat berubah setelah prioritas MVP ditetapkan.
 ## Pertanyaan Terbuka Lintas Menu
 
 1. **Master kelas/rombel, mata pelajaran, tahun ajaran/semester, dan guru wali kelas** belum disebut pada README, tetapi diperlukan oleh Jadwal, Absensi, CBT, dan eRaport. Belum ada keputusan.
-2. **Stack teknis dan mekanisme autentikasi** belum ditentukan. Kontrak API akan dibuat ulang oleh agent tech-docs.
+2. **Stack teknis dan mekanisme autentikasi** sudah terjawab: Rust/Axum, PostgreSQL 16, bearer token opaque. Kontrak API tersedia di dokumen sprint MN1.
 3. **Apakah semua modul masuk MVP** atau ada subset prioritas? Rencana ini mengasumsikan seluruh modul README masuk cakupan.
 4. **Model paket/layanan platform** (selain modul SPP) belum dijelaskan. README menyebut sistem paket atau pemilihan modul, tetapi mekanisme penagihan platform tidak dirinci.
-5. **Kepemilikan akun**: apakah satu akun dapat terhubung ke lebih dari satu sekolah, dan apakah satu akun wali dapat terhubung ke beberapa siswa?
-6. **Hak Super Admin** terhadap data operasional sekolah belum ditentukan.
-7. **Kebutuhan non-fungsional** (zona waktu, bahasa, format tanggal, retensi data, audit trail) belum ditentukan.
+5. **Kepemilikan akun**: satu akun terikat satu sekolah; email boleh sama di sekolah berbeda dengan password wajib berbeda (terjawab 2026-12-13). Wali tanpa email tetap dimaster, akun dibuat setelah email diisi. Apakah satu akun wali dapat terhubung ke beberapa siswa masih **Open**.
+6. **Hak Super Admin** terhadap data operasional sekolah: boleh penuh, dengan audit log (terjawab 2026-12-13).
+7. **Kebutuhan non-fungsional**: audit log sudah diputuskan (aksi ubah/hapus + baca lintas sekolah); retensi audit log, zona waktu, bahasa, dan format tanggal masih **Open**.
 8. **Kanal aplikasi** (web, mobile, atau keduanya) belum ditentukan.
+9. **Penyedia pengiriman email** untuk undangan aktivasi dan reset password, alamat pengirim, serta masa berlaku token reset (usulan 60 menit) dan token undangan (usulan 7 hari) belum ditentukan.
+10. **Peran `staf`** untuk pegawai non-guru sudah diputuskan (2026-12-13), tetapi rincian hak aksesnya per modul belum ada.
 
 ## Catatan Konsistensi
 

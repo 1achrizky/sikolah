@@ -37,6 +37,7 @@ Aplikasi memiliki beberapa kelompok pengguna dengan kebutuhan dan tanggung jawab
 | Super Admin | Mengelola platform secara keseluruhan, termasuk sekolah dan layanan yang tersedia. |
 | Admin Sekolah | Mengelola data dan aktivitas administrasi sekolah. |
 | Guru | Mengakses informasi dan fitur yang berkaitan dengan kegiatan mengajar. |
+| Staf/TU | Mengakses fitur administrasi sekolah sesuai penugasan, tanpa hak kelola pengguna. |
 | Siswa | Mengakses informasi akademik dan layanan yang disediakan sekolah. |
 | Wali Siswa | Mengakses informasi siswa, pembayaran, dan layanan terkait. |
 
