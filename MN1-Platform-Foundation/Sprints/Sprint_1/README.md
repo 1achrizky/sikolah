@@ -75,12 +75,14 @@ Keputusan klarifikasi pengguna **2026-12-13**:
   semua baca lintas sekolah oleh Super Admin. Baca biasa pengguna sekolah tidak
   dicatat. Admin Sekolah dapat melihat log akses sekolahnya, tetapi menunya
   disembunyikan sampai ada permintaan.
-- Admin Sekolah tidak boleh mengubah status sekolah pada default Sprint 1;
-  server menolak `403`. Konfirmasi produk masih diperlukan (Q-MN1-5).
+- Admin Sekolah **tidak boleh** mengubah status sekolah; server menolak `403`.
+  Status sekolah hanya dapat diubah Super Admin karena menentukan akses
+  layanan sekolah terhadap pemilik aplikasi (Q-MN1-5).
 
 ## Acceptance Criteria
 
 - [ ] Super Admin dapat membuat sekolah dan menentukan modul yang aktif.
+- [ ] Admin Sekolah tidak dapat mengubah status sekolah; server menolak `403`.
 - [ ] Super Admin dapat mengakses data operasional sekolah mana pun, dan setiap baca lintas sekolah tercatat di audit log.
 - [ ] Admin Sekolah dapat membuat akun dari data pegawai/wali dan mengirim undangan ke email terdaftar.
 - [ ] Admin Sekolah dapat mengirim ulang undangan ke semua akun berstatus `invited` di sekolahnya.

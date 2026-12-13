@@ -264,8 +264,8 @@ Peran bersifat tetap (enam peran) dan **tidak** dapat dikustomisasi per sekolah.
   - **success:** profil tampil; perubahan tersimpan.
 - **API:** `GET /api/v1/schools?id=`, `PATCH /api/v1/schools?id=`.
 - **Catatan:** Admin Sekolah **tidak boleh** mengubah `status` sekolah (403).
-  Perubahan status hanya untuk Super Admin. Ini perilaku default Sprint 1;
-  konfirmasi produk masih diperlukan (Q-MN1-5).
+  Perubahan status hanya untuk Super Admin karena menentukan akses layanan
+  sekolah terhadap pemilik aplikasi (Q-MN1-5).
 
 ## 10. Logout dan Sesi Berakhir
 
@@ -459,7 +459,7 @@ Peran bersifat tetap (enam peran) dan **tidak** dapat dikustomisasi per sekolah.
 |---|---|---|---|
 | Q-MN1-2 | Satu akun multi-sekolah | Tidak ada pemilih sekolah; akun terikat satu sekolah | Terjawab |
 | Q-MN1-4 | Super Admin ke data operasional | Super Admin dapat membuka data sekolah; akses tercatat | Terjawab |
-| Q-MN1-5 | Admin Sekolah mengubah status sekolah | Field status disembunyikan untuk Admin Sekolah; server menolak 403 | Default; perlu konfirmasi |
+| Q-MN1-5 | Admin Sekolah mengubah status sekolah | Field status disembunyikan untuk Admin Sekolah; server menolak 403 | Terjawab: hanya Super Admin |
 | — | Undangan/aktivasi akun | Akun baru `invited`; tautan set password per akun | Terjawab |
 | — | MFA / verifikasi email | Tidak ada di UI | Open |
 | — | Kustomisasi peran | Enam peran tetap (termasuk `staf`) | Terjawab |

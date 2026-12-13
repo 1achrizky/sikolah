@@ -49,7 +49,7 @@ platform tanpa keanggotaan sekolah.
 | Q-MN1-2 | Apakah satu akun dapat menjadi anggota beberapa sekolah? | Tidak; satu akun satu sekolah, email boleh sama dengan password berbeda | Terjawab |
 | Q-MN1-3 | Apakah peran dapat dikustomisasi per sekolah? | Tidak; enam peran tetap, termasuk `staf` | Terjawab |
 | Q-MN1-4 | Apakah Super Admin boleh membuka data operasional sekolah? | Boleh penuh, tercatat di audit log | Terjawab |
-| Q-MN1-5 | Apakah Admin Sekolah boleh mengubah status sekolah? | Default Sprint 1: tidak; server menolak `403` | Perlu konfirmasi |
+| Q-MN1-5 | Apakah Admin Sekolah boleh mengubah status sekolah? | Tidak; hanya Super Admin, karena status menentukan akses layanan sekolah terhadap pemilik aplikasi | Terjawab |
 | Q-MN1-6 | Model paket/layanan platform dan mekanisme penagihannya? | — | Open |
 | Q-MN1-7 | Stack teknis, database, dan strategi deployment? | Rust/Axum, PostgreSQL 16 | Terjawab |
 | Q-MN1-8 | Kanal aplikasi: web, mobile, atau keduanya? | — | Open |

@@ -55,8 +55,9 @@
   setelah email diisi.
 - Super Admin adalah akun platform tanpa sekolah dan boleh mengakses penuh data
   operasional semua sekolah.
-- Admin Sekolah tidak boleh mengubah status sekolah pada default Sprint 1;
-  konfirmasi produk masih diperlukan (Q-MN1-5).
+- Admin Sekolah **tidak boleh** mengubah status sekolah; server menolak `403`.
+  Hanya Super Admin yang dapat mengubahnya karena status menentukan akses
+  layanan sekolah terhadap pemilik aplikasi (Q-MN1-5).
 - Audit log masuk Sprint 1: catat semua aksi ubah/hapus semua peran dan semua
   baca lintas sekolah oleh Super Admin. Baca biasa pengguna sekolah tidak
   dicatat.

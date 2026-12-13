@@ -654,7 +654,9 @@ sudah aktif.
 
 - **Notes:** Mengubah sebagian data sekolah. Minimal satu field harus diisi.
   `admin_sekolah` boleh mengubah `name`/`slug`, tetapi **tidak** `status`
-  (`403`). Bila `schoolId` dikirim, harus sama dengan `id`.
+  (`403`). Status sekolah hanya dapat diubah Super Admin karena menentukan
+  akses layanan sekolah terhadap pemilik aplikasi. Bila `schoolId` dikirim,
+  harus sama dengan `id`.
 - **Authorization:** `super_admin`, atau `admin_sekolah` pada sekolah tersebut.
 - **Headers:** `Authorization: Bearer <token>`, `Content-Type: application/json`.
 
@@ -1297,7 +1299,7 @@ tidak valid.
 | Wali murid tanpa email | Data dimaster; akun baru dibuat setelah email diisi | Terjawab |
 | Kustomisasi peran | Enam peran tetap (CHECK), termasuk `staf` | Terjawab (Q-MN1-3): tidak dikustomisasi |
 | Super Admin ke data operasional sekolah | `[Target]` Akses penuh; baca lintas sekolah dicatat audit log | Terjawab (Q-MN1-4), belum diimplementasikan |
-| Admin Sekolah mengubah status sekolah | Server menolak `403` | Default Sprint 1; perlu konfirmasi (Q-MN1-5) |
+| Admin Sekolah mengubah status sekolah | Server menolak `403`; hanya Super Admin, karena status menentukan akses layanan sekolah | Terjawab (Q-MN1-5) |
 | Audit log | `[Target]` Tabel + endpoint baca; menu Admin Sekolah disembunyikan | Terjawab, belum diimplementasikan |
 | Retensi audit log | Belum ada kebijakan | Open |
 | Undangan/aktivasi akun via email | `[Target]` akun `invited` + token undangan; `POST /auth/accept-invitation`; kirim ulang via `POST /user-invitations` | Terjawab, belum diimplementasikan |
