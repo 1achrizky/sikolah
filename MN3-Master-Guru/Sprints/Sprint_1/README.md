@@ -68,7 +68,9 @@ Keputusan berikut **terkonfirmasi dari README**:
 
 ## Technical Docs
 
-Technical docs (UI Flow, Data Model, API Contract) belum tersedia di tree ini. Dokumen akan dibuat ulang oleh agent tech-docs pada sprint ini.
+- [UI Flow](Technical/UI_Flow.md)
+- [Data Model](Technical/Data_Model.md)
+- [API Contract](Technical/API_Contract.md)
 
 ## Work Items
 
