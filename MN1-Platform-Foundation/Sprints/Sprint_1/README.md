@@ -111,14 +111,22 @@ Keputusan klarifikasi pengguna **2026-12-13**:
 - Penyedia pengiriman email dan alamat pengirim (Q-MN1-9).
 - Masa berlaku token reset password; usulan 60 menit (Q-MN1-10).
 - Masa berlaku token undangan aktivasi; usulan 7 hari (Q-MN1-12).
-- Rate limit permintaan reset/undangan per email/IP.
-- Hak akses `staf` per modul belum dirinci (Q-MN1-11).
-- Batas impor massal pegawai/wali: MN1 menyediakan pembuatan akun + undangan;
-  impor datanya berada di MN3 (guru/pegawai) dan MN2 (siswa/wali).
-- Masa retensi audit log dan siapa saja yang boleh menghapusnya belum ditentukan.
+- Rate limit permintaan reset/undangan per email/IP (Q-MN1-13).
+- Masa retensi audit log dan siapa saja yang boleh menghapusnya (Q-MN1-14).
 - Migrasi data: akun lama yang terlanjur memiliki lebih dari satu keanggotaan
   perlu dipisah menjadi akun per sekolah, dan indeks email global perlu diganti
-  menjadi unik per sekolah (email boleh sama, password wajib beda).
+  menjadi unik per sekolah (email boleh sama, password wajib beda) (Q-MN1-15).
+- Batas impor massal pegawai/wali: MN1 menyediakan pembuatan akun + undangan;
+  impor datanya berada di MN3 (guru/pegawai) dan MN2 (siswa/wali) (Q-MN1-16).
+- Verifikasi email dan MFA belum diputuskan masuk lingkup atau tidak (Q-MN1-17).
+- Modul nonaktif ditolak dengan `403` atau `404` (Q-MN1-18).
+- Pengelolaan katalog modul: hanya `GET /modules` dengan katalog di-seed, atau
+  dapat dikelola lewat API (Q-MN1-19).
+- Guard admin terakhir: baru diterapkan pada `DELETE /users`; apakah juga
+  berlaku untuk `PATCH status=inactive` (Q-MN1-20).
+- Sumber hak Super Admin platform: `users.is_super_admin` (bootstrap) atau
+  penugasan peran (Q-MN1-21).
+- Hak akses `staf` per modul belum dirinci (Q-MN1-11).
 
 Catatan: dokumen teknis saat ini mendeskripsikan backend yang **sudah
 berjalan** dengan model multi-membership dan email unik global. Keputusan

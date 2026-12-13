@@ -57,6 +57,15 @@ platform tanpa keanggotaan sekolah.
 | Q-MN1-10 | Masa berlaku token reset password? | Usulan 60 menit | Perlu konfirmasi |
 | Q-MN1-11 | Hak akses `staf` per modul? | Mengikuti penugasan; rincian per modul belum ada | Open |
 | Q-MN1-12 | Masa berlaku token undangan aktivasi akun? | Usulan 7 hari; kirim ulang membatalkan token lama | Perlu konfirmasi |
+| Q-MN1-13 | Rate limit permintaan undangan/reset per email/IP? | — | Open |
+| Q-MN1-14 | Berapa masa retensi audit log dan siapa yang boleh menghapusnya? | — | Open |
+| Q-MN1-15 | Bagaimana migrasi akun lama yang multi-sekolah dan beremail global unik? | — | Open |
+| Q-MN1-16 | Berapa batas impor massal pegawai/wali per proses? | — | Open |
+| Q-MN1-17 | Apakah verifikasi email dan MFA masuk lingkup? | — | Open |
+| Q-MN1-18 | Modul nonaktif ditolak dengan `403` atau `404`? | — | Open |
+| Q-MN1-19 | Apakah katalog modul hanya di-seed atau dapat dikelola lewat API? | — | Open |
+| Q-MN1-20 | Apakah guard admin terakhir juga berlaku untuk `PATCH status=inactive`? | — | Open |
+| Q-MN1-21 | Sumber hak Super Admin platform: `users.is_super_admin` atau penugasan peran? | — | Open |
 
 Keputusan tambahan 2026-12-13:
 

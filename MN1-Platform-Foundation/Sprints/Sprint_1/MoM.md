@@ -82,16 +82,28 @@
 
 ## Pertanyaan Terbuka
 
-1. Bagaimana model paket dan penagihan platform?
-2. Apakah aplikasi berbasis web, mobile, atau keduanya?
-3. Berapa masa retensi audit log, dan siapa yang boleh menghapusnya?
-4. Bagaimana migrasi akun lama yang terlanjur multi-sekolah dan email global
-   menjadi akun per sekolah dengan email boleh sama dan password berbeda?
-5. Penyedia pengiriman email dan alamat pengirim untuk undangan dan tautan
-   reset?
-6. Berapa masa berlaku token reset (usulan 60 menit) dan token undangan
-   (usulan 7 hari), serta rate limit permintaan per email/IP?
-7. Apa saja hak akses peran `staf` pada tiap modul (Q-MN1-11)?
+1. Bagaimana model paket dan penagihan platform (Q-MN1-6)?
+2. Apakah aplikasi berbasis web, mobile, atau keduanya (Q-MN1-8)?
+3. Penyedia pengiriman email dan alamat pengirim untuk undangan dan tautan
+   reset (Q-MN1-9)?
+4. Berapa masa berlaku token reset (usulan 60 menit, Q-MN1-10) dan token
+   undangan (usulan 7 hari, Q-MN1-12)?
+5. Apa saja hak akses peran `staf` pada tiap modul (Q-MN1-11)?
+6. Berapa rate limit permintaan undangan/reset per email/IP (Q-MN1-13)?
+7. Berapa masa retensi audit log, dan siapa yang boleh menghapusnya
+   (Q-MN1-14)?
+8. Bagaimana migrasi akun lama yang terlanjur multi-sekolah dan email global
+   menjadi akun per sekolah dengan email boleh sama dan password berbeda
+   (Q-MN1-15)?
+9. Berapa batas impor massal pegawai/wali per proses (Q-MN1-16)?
+10. Apakah verifikasi email dan MFA masuk lingkup (Q-MN1-17)?
+11. Modul nonaktif ditolak dengan `403` atau `404` (Q-MN1-18)?
+12. Apakah katalog modul hanya di-seed atau dapat dikelola lewat API
+    (Q-MN1-19)?
+13. Apakah guard admin terakhir juga berlaku untuk `PATCH status=inactive`
+    (Q-MN1-20)?
+14. Sumber hak Super Admin platform: `users.is_super_admin` atau penugasan
+    peran (Q-MN1-21)?
 
 ## Action Items
 

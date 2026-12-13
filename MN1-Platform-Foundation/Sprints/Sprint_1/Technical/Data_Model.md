@@ -346,14 +346,16 @@ erDiagram
 
 | Hal | Dampak Model | Status |
 |---|---|---|
-| Satu akun satu sekolah | `[Target]` `users.school_id` + `UNIQUE (user_id)` pada `memberships`; migrasi akun lama perlu dipisah | Diputuskan, belum diimplementasikan |
+| Satu akun satu sekolah | `[Target]` `users.school_id` + `UNIQUE (user_id)` pada `memberships`; migrasi akun lama perlu dipisah (Q-MN1-15) | Diputuskan, belum diimplementasikan |
 | Password unik per email | `[Target]` Ditegakkan aplikasi (Argon2 bersalt), bukan constraint DB | Diputuskan, belum diimplementasikan |
 | Ganti password login pertama | Diganti aktivasi undangan: akun `invited` tanpa password | Diputuskan, belum diimplementasikan |
-| Undangan aktivasi akun | `[Target]` `user_action_tokens` purpose `invitation`; satu token per akun; usulan 7 hari | Diputuskan, belum diimplementasikan |
-| Lupa password | `[Target]` `user_action_tokens` purpose `password_reset`; satu token per akun; usulan 60 menit | Diputuskan, belum diimplementasikan |
+| Undangan aktivasi akun | `[Target]` `user_action_tokens` purpose `invitation`; satu token per akun; usulan 7 hari (Q-MN1-12) | Diputuskan, belum diimplementasikan |
+| Lupa password | `[Target]` `user_action_tokens` purpose `password_reset`; satu token per akun; usulan 60 menit (Q-MN1-10) | Diputuskan, belum diimplementasikan |
+| Rate limit undangan/reset | Perlu kolom/tabel pencatat percobaan per email/IP | Open (Q-MN1-13) |
 | Kustomisasi peran | `role` dibatasi CHECK enam nilai (termasuk `staf`) | Diputuskan: tidak dikustomisasi |
-| Audit log | `[Target]` tabel `audit_logs`; retensi belum ditentukan | Diputuskan, belum diimplementasikan |
+| Audit log | `[Target]` tabel `audit_logs`; retensi belum ditentukan (Q-MN1-14) | Diputuskan, belum diimplementasikan |
 | Wali tanpa email | Tidak ada akun sampai email tersedia; `users.email` NOT NULL | Diputuskan, belum diimplementasikan |
-| MFA / verifikasi email | Belum ada kolom/tabel pendukung | Open |
-| Paket/layanan platform | Belum ada tabel paket/langganan | Open |
-| Status modul nonaktif (`403` vs `404`) | Tidak ada kolom tambahan; keputusan guard belum ada | Open |
+| MFA / verifikasi email | Belum ada kolom/tabel pendukung | Open (Q-MN1-17) |
+| Paket/layanan platform | Belum ada tabel paket/langganan | Open (Q-MN1-6) |
+| Status modul nonaktif (`403` vs `404`) | Tidak ada kolom tambahan; keputusan guard belum ada | Open (Q-MN1-18) |
+| Sumber hak Super Admin platform | `users.is_super_admin` (bootstrap) vs penugasan peran | Open (Q-MN1-21) |

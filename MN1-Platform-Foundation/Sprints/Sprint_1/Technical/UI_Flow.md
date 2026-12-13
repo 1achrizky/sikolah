@@ -461,15 +461,18 @@ Peran bersifat tetap (enam peran) dan **tidak** dapat dikustomisasi per sekolah.
 | Q-MN1-4 | Super Admin ke data operasional | Super Admin dapat membuka data sekolah; akses tercatat | Terjawab |
 | Q-MN1-5 | Admin Sekolah mengubah status sekolah | Field status disembunyikan untuk Admin Sekolah; server menolak 403 | Terjawab: hanya Super Admin |
 | — | Undangan/aktivasi akun | Akun baru `invited`; tautan set password per akun | Terjawab |
-| — | MFA / verifikasi email | Tidak ada di UI | Open |
+| Q-MN1-17 | MFA / verifikasi email | Tidak ada di UI | Open |
 | — | Kustomisasi peran | Enam peran tetap (termasuk `staf`) | Terjawab |
-| — | Hak akses `staf` per modul | Belum dirinci; mengikuti penugasan | Open |
-| — | Modul nonaktif: 403 vs 404 | UI menampilkan modul aktif saja; guard endpoint modul bisnis belum ada | Open |
-| — | Pengelolaan katalog modul | Hanya baca (`GET /modules`); katalog di-seed | Open |
-| — | Retensi audit log | Belum ditentukan; UI belum menampilkan kebijakan retensi | Open |
+| Q-MN1-11 | Hak akses `staf` per modul | Belum dirinci; mengikuti penugasan | Open |
+| Q-MN1-18 | Modul nonaktif: 403 vs 404 | UI menampilkan modul aktif saja; guard endpoint modul bisnis belum ada | Open |
+| Q-MN1-19 | Pengelolaan katalog modul | Hanya baca (`GET /modules`); katalog di-seed | Open |
+| Q-MN1-14 | Retensi audit log | Belum ditentukan; UI belum menampilkan kebijakan retensi | Open |
 | — | Aturan panjang/kompleksitas password | Min 10, huruf besar/kecil, angka, karakter khusus | Terjawab |
 | — | Lupa password | Tautan reset dikirim per akun; token sekali pakai | Terjawab |
-| — | Penyedia email (undangan + reset) | Belum dipilih; memblokir pengiriman tautan | Open |
-| — | Masa berlaku token reset | Usulan 60 menit | Perlu konfirmasi |
-| — | Masa berlaku token undangan | Usulan 7 hari | Perlu konfirmasi |
+| Q-MN1-9 | Penyedia email (undangan + reset) | Belum dipilih; memblokir pengiriman tautan | Open |
+| Q-MN1-10 | Masa berlaku token reset | Usulan 60 menit | Perlu konfirmasi |
+| Q-MN1-12 | Masa berlaku token undangan | Usulan 7 hari | Perlu konfirmasi |
+| Q-MN1-13 | Rate limit undangan/reset | UI menampilkan pesan `429` bila terlalu sering | Open |
+| Q-MN1-16 | Batas impor massal pegawai/wali | Form impor perlu batas jumlah per proses | Open |
+| Q-MN1-20 | Guard admin terakhir saat `PATCH status=inactive` | Tombol nonaktifkan perlu cegah admin terakhir | Open |
 | — | Wali tanpa email | Data dimaster, akun dibuat setelah email diisi | Terjawab |

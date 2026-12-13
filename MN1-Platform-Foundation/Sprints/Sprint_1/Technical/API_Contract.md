@@ -1292,20 +1292,20 @@ tidak valid.
 | Ganti password login pertama | Diganti alur undangan: akun `invited` menetapkan password lewat `POST /auth/accept-invitation`; `change-password` untuk penggantian biasa | Terjawab, belum diimplementasikan |
 | Kebijakan password | `[Target]` Min 10, huruf besar/kecil, angka, karakter khusus | Terjawab, belum diimplementasikan |
 | Lupa password lewat email | `[Target]` `forgot-password` + `reset-password`; token per akun, sekali pakai | Terjawab, belum diimplementasikan |
-| Penyedia email (undangan + reset) | Belum dipilih; alamat pengirim dan template belum ada | Open |
-| Masa berlaku token reset | Usulan 60 menit; rate limit belum ditentukan | Perlu konfirmasi |
-| Masa berlaku token undangan | Usulan 7 hari; kirim ulang membatalkan token lama | Perlu konfirmasi |
+| Penyedia email (undangan + reset) | Belum dipilih; alamat pengirim dan template belum ada | Open (Q-MN1-9) |
+| Masa berlaku token reset | Usulan 60 menit; rate limit belum ditentukan | Perlu konfirmasi (Q-MN1-10, Q-MN1-13) |
+| Masa berlaku token undangan | Usulan 7 hari; kirim ulang membatalkan token lama | Perlu konfirmasi (Q-MN1-12) |
 | Hak akses `staf` per modul | Mengikuti penugasan; rincian belum ada | Open (Q-MN1-11) |
 | Wali murid tanpa email | Data dimaster; akun baru dibuat setelah email diisi | Terjawab |
 | Kustomisasi peran | Enam peran tetap (CHECK), termasuk `staf` | Terjawab (Q-MN1-3): tidak dikustomisasi |
 | Super Admin ke data operasional sekolah | `[Target]` Akses penuh; baca lintas sekolah dicatat audit log | Terjawab (Q-MN1-4), belum diimplementasikan |
 | Admin Sekolah mengubah status sekolah | Server menolak `403`; hanya Super Admin, karena status menentukan akses layanan sekolah | Terjawab (Q-MN1-5) |
 | Audit log | `[Target]` Tabel + endpoint baca; menu Admin Sekolah disembunyikan | Terjawab, belum diimplementasikan |
-| Retensi audit log | Belum ada kebijakan | Open |
+| Retensi audit log | Belum ada kebijakan | Open (Q-MN1-14) |
 | Undangan/aktivasi akun via email | `[Target]` akun `invited` + token undangan; `POST /auth/accept-invitation`; kirim ulang via `POST /user-invitations` | Terjawab, belum diimplementasikan |
-| Verifikasi email / MFA | Tidak ada | Open |
-| Modul nonaktif: `403` vs `404` | Belum ada guard endpoint modul bisnis; `PUT /school-modules` menolak kode tak dikenal dengan `400` | Open |
-| Pengelolaan katalog modul | Hanya `GET /modules`; katalog di-seed | Open |
+| Verifikasi email / MFA | Tidak ada | Open (Q-MN1-17) |
+| Modul nonaktif: `403` vs `404` | Belum ada guard endpoint modul bisnis; `PUT /school-modules` menolak kode tak dikenal dengan `400` | Open (Q-MN1-18) |
+| Pengelolaan katalog modul | Hanya `GET /modules`; katalog di-seed | Open (Q-MN1-19) |
 | Paket/layanan & penagihan | Tidak ada endpoint/tabel | Open (Q-MN1-6) |
-| Batas admin terakhir via `PATCH status=inactive` | Guard admin terakhir hanya diterapkan pada `DELETE /users`; `PATCH` belum memeriksanya | Perlu keputusan (implementasi) |
-| Sumber hak Super Admin platform | Ditentukan oleh `users.is_super_admin` (bootstrap). Menetapkan peran `super_admin` pada membership tidak otomatis menjadikan akun Super Admin platform | Perlu keputusan (implementasi) |
+| Batas admin terakhir via `PATCH status=inactive` | Guard admin terakhir hanya diterapkan pada `DELETE /users`; `PATCH` belum memeriksanya | Perlu keputusan (Q-MN1-20) |
+| Sumber hak Super Admin platform | Ditentukan oleh `users.is_super_admin` (bootstrap). Menetapkan peran `super_admin` pada membership tidak otomatis menjadikan akun Super Admin platform | Perlu keputusan (Q-MN1-21) |
